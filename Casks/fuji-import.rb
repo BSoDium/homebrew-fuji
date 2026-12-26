@@ -24,6 +24,7 @@ cask "fuji-import" do
       fuji-import-setup
 
     Run it again after `brew upgrade` to update the installed app (your settings are kept).
-    To remove Fuji Import from this Mac (your photos and settings backup stay): `fuji-import-remove`.
+    To remove Fuji Import, run `fuji-import-remove` BEFORE `brew uninstall --cask fuji-import`: Homebrew alone
+    leaves the installed app and its background check. Your photos and settings backup are never touched.
   EOS
 end
