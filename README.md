@@ -1,4 +1,4 @@
-# homebrew-fuji
+# Homebrew-fuji
 
 Homebrew casks for [Fuji Import and Fuji Keep](https://github.com/BSoDium/Fuji-import).
 
